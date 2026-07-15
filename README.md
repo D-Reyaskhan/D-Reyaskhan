@@ -11,10 +11,10 @@
 ## 🚀 About Me
 
 - 🔧 **4+ years** building and scaling cloud infrastructure on **Azure & AWS**
-- ☸️ Managing **20+ AKS clusters** and **1,000+ containers** with zero-downtime
+- ☸️ Managing **20+ AKS clusters** and **30+ Azure VMs** supporting **1,000+ microservices** at **99.99% uptime**
 - ⚙️ Passionate about **Infrastructure as Code**, **automation**, and **GitOps workflows**
 - 📝 Writing about DevOps on **LinkedIn** — Terraform, Kubernetes, CI/CD & cloud
-- 🎯 Currently pursuing **AZ-104** and **HashiCorp Terraform Associate**
+- 🎯 Microsoft Certified: Azure Administrator Associate — currently pursuing **HashiCorp Terraform Associate**
 
 ---
 
@@ -28,6 +28,7 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 
 **CI/CD & Automation**
 
@@ -37,11 +38,12 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**Monitoring & Web**
+**Monitoring & Observability**
 
 ![New Relic](https://img.shields.io/badge/New_Relic-008C99?style=for-the-badge&logo=newrelic&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
@@ -55,6 +57,30 @@
 
 ## 📌 Featured Projects
 
+### ☁️ [AWS EC2 Multi-Account Instance Alerting](https://github.com/D-Reyaskhan)
+> Serverless cross-account alerting system using **EventBridge, Lambda & SNS**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
+
+- Monitors EC2 start/stop events across 9 AWS accounts
+- Delivers enriched email notifications with instance & account names within 60 seconds
+- Fully serverless — zero additional infrastructure cost
+
+---
+
+### 📋 [Cross-Account EC2 Inventory Reporting](https://github.com/D-Reyaskhan)
+> Automated multi-account AWS EC2 inventory collection via **Python + AWS CLI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AWS CLI](https://img.shields.io/badge/AWS_CLI-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
+- Queries instance metadata across accounts via AWS CloudShell
+- Exports structured CSV reports, eliminating manual console auditing
+- Cut inventory reconciliation time by ~70%
+
+---
+
 ### 🤖 [Azure Entra ID Guest User Automation](https://github.com/D-Reyaskhan)
 > Automated bulk guest user creation in Azure Entra ID using **Python + Microsoft Graph API**
 
@@ -64,7 +90,7 @@
 
 - MSAL authentication with secure `.env` credential management
 - Deployed via Windows Task Scheduler for hands-off execution
-- Eliminated hours of manual user provisioning per onboarding cycle
+- Reduced manual IAM provisioning effort by ~80%
 
 ---
 
@@ -87,7 +113,7 @@
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 - Zero manual intervention on unplanned reset events
-- Graceful shutdown and restart sequencing for Adapt2Admin
+- Graceful shutdown and restart sequencing for production services
 
 ---
 
@@ -115,7 +141,7 @@
 ## 🏅 Certifications
 
 ![AZ-900](https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AZ-104](https://img.shields.io/badge/AZ--104-In_Progress-orange?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-2E8B57?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Terraform Associate](https://img.shields.io/badge/Terraform_Associate-In_Progress-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 ---
